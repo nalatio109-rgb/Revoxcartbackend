@@ -1,0 +1,25 @@
+{
+  "name": "revox-backend",
+  "version": "1.0.0",
+  "description": "REVOX Automotive Interior Coating - Backend REST API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "revox",
+    "express",
+    "rest-api",
+    "backend"
+  ],
+  "author": "REVOX Team",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "mongoose": "^8.24.11"
+  }
+}

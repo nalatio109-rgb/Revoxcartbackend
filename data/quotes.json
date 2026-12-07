@@ -1,0 +1,16 @@
+[
+  {
+    "id": "QUO-DEMO-01",
+    "createdAt": "2026-11-29T22:52:05.544Z",
+    "updatedAt": "2026-11-29T22:52:05.544Z",
+    "fullName": "Lê Hoàng Nam",
+    "phone": "0909123888",
+    "email": "nam.le@autocare.vn",
+    "workshopName": "Nam Auto Detailing",
+    "city": "Hà Nội",
+    "productCategory": "Gói Detailing Studio Pro",
+    "estimatedQuantity": "3 - 5 Bộ / Tháng",
+    "notes": "Cần tư vấn thiết bị súng phun HVLP và bảng màu Nappa OEM",
+    "status": "pending"
+  }
+]
