@@ -76,10 +76,15 @@ const sanitizePayload = (body = {}, existing = null) => {
 
   const imageUrl = images[0] || (body.imageUrl ?? existing?.imageUrl ?? '').trim();
 
+  const rawPrice = body.price !== undefined ? body.price : existing?.price;
+  const parsedPrice = Number(String(rawPrice ?? 0).replace(/[^\d.]/g, ''));
+  const price = Number.isFinite(parsedPrice) && parsedPrice > 0 ? Math.round(parsedPrice) : 0;
+
   return {
     id,
     code,
     name,
+    price,
     category,
     categoryName: CATEGORY_NAME_MAP[category] || 'Phục hồi da nội thất',
     surfaceType: (body.surfaceType ?? existing?.surfaceType ?? 'Nội thất ô tô').trim(),

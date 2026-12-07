@@ -19,6 +19,11 @@ const productSchema = new mongoose.Schema(
       required: [true, 'Vui lòng cung cấp tên sản phẩm'],
       trim: true
     },
+    price: {
+      type: Number,
+      default: 0,
+      min: 0
+    },
     category: {
       type: String,
       enum: ['plastic', 'leather', 'felt', 'tools'],
